@@ -1,0 +1,9 @@
+name: digitalocean
+display_name: DigitalOcean
+description: Droplets, k8s, volumes, databases, app platform, DNS, projects.
+category: developer
+spec_url: https://api-engineering.nyc3.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml
+spec_format: yaml
+tier: official
+homepage: https://docs.digitalocean.com/reference/api/api-reference/
+notes: Auth via DIGITALOCEAN_TOKEN (Personal Access Token).

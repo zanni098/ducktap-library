@@ -1,0 +1,9 @@
+name: twilio
+display_name: Twilio
+description: SMS, voice, video, WhatsApp — messages, calls, numbers, lookups.
+category: communication
+spec_url: https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/yaml/twilio_api_v2010.yaml
+spec_format: yaml
+tier: official
+homepage: https://www.twilio.com/docs/usage/api
+notes: Auth via TWILIO_ACCOUNT_SID + TWILIO_AUTH_TOKEN (HTTP Basic).

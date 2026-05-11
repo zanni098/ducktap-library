@@ -1,0 +1,9 @@
+name: sentry
+display_name: Sentry
+description: Sentry public API — projects, issues, events, releases, organizations.
+category: developer
+spec_url: https://docs.sentry.io/api/openapi.json
+spec_format: json
+tier: official
+homepage: https://docs.sentry.io/api/
+notes: Auth via SENTRY_TOKEN (auth token from Settings > Auth Tokens).

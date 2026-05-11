@@ -1,0 +1,9 @@
+name: jsonplaceholder
+display_name: JSONPlaceholder
+description: Free fake REST API for testing — posts, comments, albums, photos, todos, users.
+category: example
+spec_url: https://raw.githubusercontent.com/typicode/jsonplaceholder/master/openapi.json
+spec_format: json
+tier: community
+homepage: https://jsonplaceholder.typicode.com/
+notes: No auth. Good second smoke test after petstore.

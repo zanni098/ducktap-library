@@ -1,0 +1,9 @@
+name: discord
+display_name: Discord REST
+description: Discord v10 REST — guilds, channels, messages, members, roles, webhooks.
+category: communication
+spec_url: https://raw.githubusercontent.com/discord/discord-api-spec/main/specs/openapi.json
+spec_format: json
+tier: community
+homepage: https://discord.com/developers/docs
+notes: Auth via DISCORD_TOKEN (bot token).

@@ -1,0 +1,9 @@
+name: asana
+display_name: Asana
+description: Tasks, projects, workspaces, sections, attachments, custom fields.
+category: productivity
+spec_url: https://raw.githubusercontent.com/Asana/openapi/master/defs/asana_oas.yaml
+spec_format: yaml
+tier: official
+homepage: https://developers.asana.com/reference
+notes: Auth via ASANA_TOKEN (personal access token).

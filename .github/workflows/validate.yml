@@ -1,0 +1,38 @@
+name: Validate recipes
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install DuckTap
+        run: pip install ducktap || pip install git+https://github.com/zanni098/DuckTap
+      - name: Validate every YAML against CatalogEntry
+        run: |
+          python - <<'PY'
+          import sys, pathlib, yaml
+          from ducktap.catalog.registry import CatalogEntry
+          bad = []
+          for p in pathlib.Path('.').rglob('*.yaml'):
+              if any(part.startswith('.') for part in p.parts):
+                  continue
+              try:
+                  data = yaml.safe_load(p.read_text(encoding='utf-8'))
+                  if not isinstance(data, dict):
+                      continue
+                  CatalogEntry(**data)
+                  print(f'OK    {p}')
+              except Exception as e:
+                  bad.append((p, e))
+                  print(f'FAIL  {p}: {e}', file=sys.stderr)
+          if bad:
+              print(f'\n{len(bad)} invalid recipe(s).', file=sys.stderr)
+              sys.exit(1)
+          PY

@@ -1,0 +1,9 @@
+name: hubspot
+display_name: HubSpot CRM
+description: Contacts, companies, deals, tickets, products, line items, pipelines.
+category: productivity
+spec_url: https://api.hubspot.com/api-catalog-public/v1/apis/crm/v3/objects
+spec_format: json
+tier: community
+homepage: https://developers.hubspot.com/docs/api/overview
+notes: Auth via HUBSPOT_TOKEN (private app access token). Spec is split per object type; this entry covers the v3 objects API.

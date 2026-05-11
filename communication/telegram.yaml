@@ -1,0 +1,9 @@
+name: telegram
+display_name: Telegram Bot API
+description: Telegram Bot API — send messages, manage chats, callback queries, inline mode.
+category: communication
+spec_url: https://raw.githubusercontent.com/sys-001/telegram-bot-api-spec/main/openapi.yaml
+spec_format: yaml
+tier: community
+homepage: https://core.telegram.org/bots/api
+notes: Auth via TELEGRAM_TOKEN (bot token from @BotFather, used in path).

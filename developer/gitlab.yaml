@@ -1,0 +1,9 @@
+name: gitlab
+display_name: GitLab REST
+description: GitLab v4 REST API — projects, MRs, issues, pipelines, registry.
+category: developer
+spec_url: https://gitlab.com/gitlab-org/gitlab/-/raw/master/doc/api/openapi/openapi_v2.yaml
+spec_format: yaml
+tier: official
+homepage: https://docs.gitlab.com/ee/api/
+notes: Auth via GITLAB_TOKEN (PAT with `api` scope).
