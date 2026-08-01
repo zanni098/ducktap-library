@@ -22,15 +22,23 @@ ducktap catalog print stripe
 ## Layout
 
 ```
-ducktap-library/
-├── productivity/        # Slack, Linear, Notion, Asana, …
-├── developer/           # GitHub, GitLab, Sentry, npm, Docker Hub, …
-├── payments/            # Stripe, Mercury, Plaid, …
-├── social/              # Mastodon, Bluesky, YouTube, …
-├── travel/              # Kayak, Google Flights (sniff), Amtrak, …
-├── communication/       # Discord, Telegram, Twilio, SendGrid, …
-└── example/             # Petstore, JSONPlaceholder
+ducktap-library/            32 recipes across 12 categories
+├── commerce/            # Shopify
+├── communication/       # Discord, Slack, Telegram, Twilio
+├── developer/           # DigitalOcean, GitHub, GitLab, Jira,
+│                        # LaunchDarkly, Postman, Sentry, Supabase
+├── entertainment/       # ElevenLabs, Spotify, Twitch
+├── example/             # JSONPlaceholder, Petstore
+├── finance/             # Adyen, Mercury
+├── marketing/           # Mailchimp
+├── payments/            # Plaid, Stripe
+├── productivity/        # Asana, Box, HubSpot, Linear, Notion, Trello
+├── social/              # Reddit
+├── support/             # Zendesk
+└── travel/              # OpenRouteService
 ```
+
+New categories are welcome — create the folder alongside your recipe.
 
 Each `*.yaml` follows
 [`ducktap.catalog.registry.CatalogEntry`](https://github.com/zanni098/DuckTap/blob/main/src/ducktap/catalog/registry.py).
@@ -72,7 +80,7 @@ Each `*.yaml` follows
 | `category`       | ✓        | Folder name (`developer`, `payments`, …).           |
 | `spec_url`       |          | HTTPS link to the OpenAPI / Swagger spec.           |
 | `spec_path`      |          | Local path (relative to recipe file).               |
-| `spec_format`    |          | `json` \| `yaml` (default `yaml`).                  |
+| `spec_format`    |          | `json` \| `yaml` \| `har` \| `sniff` (default `yaml`). |
 | `sniff_url`      |          | If no spec exists, the URL to browser-sniff.        |
 | `sniff_actions`  |          | List of Playwright actions to drive the page.       |
 | `tier`           | ✓        | `official` (maintainer-vetted) / `community` / `experimental`. |
